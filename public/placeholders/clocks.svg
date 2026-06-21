@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Wall clock product placeholder">
+  <rect width="900" height="700" fill="#f1f5f9"/>
+  <circle cx="450" cy="350" r="235" fill="#ffffff" stroke="#0f766e" stroke-width="24"/>
+  <circle cx="450" cy="350" r="16" fill="#0f172a"/>
+  <path d="M450 190v165l108 74" stroke="#0f172a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M450 145v42M450 513v42M245 350h42M613 350h42" stroke="#64748b" stroke-width="18" stroke-linecap="round"/>
+</svg>

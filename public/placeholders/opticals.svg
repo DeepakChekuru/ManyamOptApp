@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Eyeglasses product placeholder">
+  <rect width="900" height="700" fill="#eef2ff"/>
+  <path d="M180 350c40-70 160-90 235-36 25 18 45 18 70 0 75-54 195-34 235 36" fill="none" stroke="#0f766e" stroke-width="28" stroke-linecap="round"/>
+  <rect x="205" y="300" width="210" height="130" rx="56" fill="#ffffff" stroke="#0f172a" stroke-width="20"/>
+  <rect x="485" y="300" width="210" height="130" rx="56" fill="#ffffff" stroke="#0f172a" stroke-width="20"/>
+  <path d="M415 365h70" stroke="#0f172a" stroke-width="20" stroke-linecap="round"/>
+</svg>

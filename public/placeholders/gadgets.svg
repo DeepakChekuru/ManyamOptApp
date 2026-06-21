@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Mobile phone product placeholder">
+  <rect width="900" height="700" fill="#e0f2fe"/>
+  <rect x="315" y="80" width="270" height="540" rx="42" fill="#0f172a"/>
+  <rect x="340" y="125" width="220" height="410" rx="16" fill="#f8fafc"/>
+  <circle cx="450" cy="575" r="18" fill="#64748b"/>
+  <path d="M385 185h130M385 235h95M385 285h130" stroke="#0f766e" stroke-width="18" stroke-linecap="round"/>
+</svg>

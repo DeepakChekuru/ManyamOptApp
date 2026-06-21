@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Watch product placeholder">
+  <rect width="900" height="700" fill="#ecfdf5"/>
+  <path d="M410 40h80l35 190H375L410 40Zm-35 430h150l-35 190h-80l-35-190Z" fill="#334155"/>
+  <circle cx="450" cy="350" r="155" fill="#0f766e"/>
+  <circle cx="450" cy="350" r="112" fill="#f8fafc"/>
+  <path d="M450 280v82l62 38" stroke="#0f172a" stroke-width="18" stroke-linecap="round"/>
+</svg>
